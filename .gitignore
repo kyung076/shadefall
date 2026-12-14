@@ -1,0 +1,7 @@
+# Personal local config & runtime data (do not commit)
+config.json
+aliases.json
+helper.log
+helper.pid
+backups/
+*.lnk

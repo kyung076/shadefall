@@ -1,0 +1,12 @@
+{
+  "shadefallDir": "C:\\Path\\To\\Folder\\Containing\\Shadefall",
+  "localSteamId64": "",
+  "pollIntervalMs": 3000,
+  "announceUnassignedAfterMs": 8000,
+  "announceTeamSwitch": true,
+  "announceLeave": true,
+  "announceListMarks": true,
+  "excludeKindLabels": [],
+  "aliasSyncPort": 8731,
+  "showInGameNameWithAlias": true
+}
